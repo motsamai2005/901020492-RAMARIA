@@ -1,0 +1,30 @@
+
+.grid-container{
+display: grid;
+grid-template-columns: repeat(2, 1fr);}
+
+
+
+.items{
+
+  border: 20px solid;
+}
+
+
+}
+header {
+  background-color: #007a3d;
+  color: white;
+  text-align: center;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: black;
+  font-size: 30px;
+  margin-right:50px ;
+}
+
+
+

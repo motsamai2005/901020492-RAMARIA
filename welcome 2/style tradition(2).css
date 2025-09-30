@@ -1,0 +1,36 @@
+.grid-container{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 50px;
+	grid-gap: 10px;
+	border-color: solid;
+;
+
+}
+.items{
+	background-color: lightskyblue;
+	border: 15px solid;
+	font-size: 35px;
+	border-radius: 20px;
+
+
+}.item1{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	background-color: cyan;
+	font-size: 20px;
+	border-radius: 30px;
+
+
+
+}h1{background-color: whitesmoke;
+	font-size: 50px;
+	color:black;
+	text-align:center;
+
+}
+body{
+
+	background-image:url(flag.jpg)
+
+}
